@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Churn Prediction Engine — Power BI Dashboard Layout</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #F0F2F5; color: #1E2A38; }
+
+  .top-bar {
+    background: linear-gradient(135deg, #1A3C5E 0%, #0D6EAB 100%);
+    padding: 14px 28px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .top-bar h1 { color: #fff; font-size: 1.15rem; font-weight: 700; letter-spacing: 0.5px; }
+  .top-bar .meta { color: #A8D4F5; font-size: 0.78rem; }
+  .top-bar .filters { display: flex; gap: 10px; align-items: center; }
+  .top-bar select {
+    background: rgba(255,255,255,0.15); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 6px; padding: 5px 10px; font-size: 0.78rem; cursor: pointer;
+  }
+  .top-bar select option { background: #1A3C5E; }
+
+  .kpi-row {
+    display: grid; grid-template-columns: repeat(5, 1fr);
+    gap: 14px; padding: 18px 24px 10px;
+  }
+  .kpi-card {
+    background: #fff; border-radius: 10px;
+    padding: 16px 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    border-top: 4px solid;
+    position: relative;
+  }
+  .kpi-card.red { border-color: #E53E3E; }
+  .kpi-card.orange { border-color: #ED8936; }
+  .kpi-card.green { border-color: #38A169; }
+  .kpi-card.blue { border-color: #0D6EAB; }
+  .kpi-card.purple { border-color: #805AD5; }
+  .kpi-label { font-size: 0.72rem; color: #718096; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+  .kpi-value { font-size: 1.7rem; font-weight: 800; color: #1A3C5E; }
+  .kpi-sub { font-size: 0.72rem; margin-top: 4px; }
+  .kpi-sub.up { color: #38A169; } .kpi-sub.down { color: #E53E3E; }
+  .kpi-badge {
+    position: absolute; top: 12px; right: 12px;
+    background: rgba(0,0,0,0.06); border-radius: 20px;
+    padding: 2px 8px; font-size: 0.65rem; color: #555;
+  }
+
+  .main-grid {
+    display: grid; grid-template-columns: 2fr 1.2fr;
+    gap: 14px; padding: 6px 24px;
+  }
+  .bottom-grid {
+    display: grid; grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 14px; padding: 6px 24px 18px;
+  }
+
+  .card {
+    background: #fff; border-radius: 10px;
+    padding: 18px 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  }
+  .card-title {
+    font-size: 0.82rem; font-weight: 700; color: #1A3C5E;
+    margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between;
+  }
+  .card-title span { font-size: 0.7rem; color: #718096; font-weight: 400; }
+
+  /* Retention Heatmap */
+  .heatmap { overflow-x: auto; }
+  .heatmap table { border-collapse: collapse; width: 100%; font-size: 0.72rem; }
+  .heatmap th { background: #1A3C5E; color: #fff; padding: 7px 8px; text-align: center; font-weight: 600; }
+  .heatmap td { text-align: center; padding: 7px 6px; border: 1px solid #E2E8F0; font-weight: 600; font-size: 0.7rem; }
+  .h100{background:#1A7A4A;color:#fff}.h90{background:#2D9B5E;color:#fff}.h80{background:#48BB78;color:#fff}
+  .h70{background:#9AE6B4;color:#1A3C5E}.h60{background:#FEFCBF;color:#1A3C5E}.h50{background:#FBBF24;color:#1A3C5E}
+  .h40{background:#F97316;color:#fff}.h30{background:#E53E3E;color:#fff}.h20{background:#9B2C2C;color:#fff}
+  .h-label{background:#1A3C5E;color:#fff;text-align:left;padding-left:10px;font-size:0.7rem;}
+
+  /* Risk Leaderboard */
+  .leaderboard { overflow-y: auto; max-height: 240px; }
+  .lb-row { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid #F0F4F8; }
+  .lb-row:last-child { border-bottom: none; }
+  .lb-rank { width: 22px; height: 22px; border-radius: 50%; background: #1A3C5E; color: #fff; font-size: 0.65rem; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .lb-info { flex: 1; }
+  .lb-name { font-size: 0.78rem; font-weight: 600; color: #1E2A38; }
+  .lb-meta { font-size: 0.66rem; color: #718096; }
+  .lb-risk { flex-shrink: 0; text-align: right; }
+  .risk-bar-wrap { width: 70px; background: #E2E8F0; border-radius: 10px; height: 6px; margin-top: 3px; }
+  .risk-bar { height: 6px; border-radius: 10px; }
+  .risk-score { font-size: 0.75rem; font-weight: 700; }
+  .score-high { color: #E53E3E; }
+  .score-med { color: #ED8936; }
+
+  /* Bar chart (feature-retention) */
+  .bar-chart { display: flex; flex-direction: column; gap: 10px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; }
+  .bar-label { font-size: 0.7rem; color: #4A5568; width: 110px; flex-shrink: 0; text-align: right; }
+  .bar-track { flex: 1; background: #EDF2F7; border-radius: 6px; height: 22px; position: relative; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 6px; display: flex; align-items: center; padding-left: 8px; }
+  .bar-val { font-size: 0.68rem; font-weight: 700; color: #fff; }
+  .bar-pct { font-size: 0.68rem; color: #718096; margin-left: 6px; }
+
+  /* Donut */
+  .donut-wrap { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  svg.donut { overflow: visible; }
+  .legend { display: flex; flex-direction: column; gap: 6px; width: 100%; margin-top: 4px; }
+  .legend-row { display: flex; align-items: center; gap: 8px; font-size: 0.72rem; }
+  .legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .legend-label { flex: 1; color: #4A5568; }
+  .legend-val { font-weight: 700; color: #1A3C5E; }
+
+  /* Intervention tracker */
+  .int-table { width: 100%; border-collapse: collapse; font-size: 0.72rem; }
+  .int-table th { background: #EDF2F7; color: #4A5568; padding: 7px 8px; text-align: left; font-size: 0.68rem; font-weight: 600; }
+  .int-table td { padding: 7px 8px; border-bottom: 1px solid #F0F4F8; }
+  .int-table tr:hover td { background: #F7FAFC; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 0.65rem; font-weight: 600; }
+  .badge-email { background: #EBF8FF; color: #0D6EAB; }
+  .badge-app { background: #F0FFF4; color: #2F855A; }
+  .badge-cs { background: #FFF5F5; color: #C53030; }
+  .success { color: #2F855A; font-weight: 700; }
+  .pending { color: #ED8936; font-weight: 600; }
+
+  /* ARR Risk Meter */
+  .arr-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .meter-svg { overflow: visible; }
+  .arr-stat { text-align: center; }
+  .arr-big { font-size: 1.4rem; font-weight: 800; color: #E53E3E; }
+  .arr-label { font-size: 0.7rem; color: #718096; }
+  .arr-breakdown { display: flex; gap: 12px; margin-top: 8px; width: 100%; }
+  .arr-item { flex: 1; text-align: center; padding: 8px; background: #F7FAFC; border-radius: 8px; }
+  .arr-item-val { font-size: 0.9rem; font-weight: 700; }
+  .arr-item-label { font-size: 0.62rem; color: #718096; }
+
+  .footer-bar {
+    text-align: center; padding: 10px; font-size: 0.68rem; color: #A0AEC0;
+    background: #fff; border-top: 1px solid #E2E8F0;
+  }
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <div>
+    <h1>🔍 Churn Prediction Engine — Retention Analytics Dashboard</h1>
+    <div class="meta">SaaS B2B Platform &nbsp;|&nbsp; Data refreshed daily &nbsp;|&nbsp; Power BI Layout Reference</div>
+  </div>
+  <div class="filters">
+    <select><option>All Plans</option><option>Free Trial</option><option>Starter</option><option>Professional</option><option>Enterprise</option></select>
+    <select><option>All Regions</option><option>North America</option><option>Europe</option><option>Asia Pacific</option><option>India</option></select>
+    <select><option>Last 30 Days</option><option>Last 60 Days</option><option>Last 90 Days</option></select>
+  </div>
+</div>
+
+<!-- KPI Row -->
+<div class="kpi-row">
+  <div class="kpi-card red">
+    <div class="kpi-badge">Paid Tier</div>
+    <div class="kpi-label">Churn Rate (30d)</div>
+    <div class="kpi-value">8.2%</div>
+    <div class="kpi-sub down">▲ 1.1% vs last month</div>
+  </div>
+  <div class="kpi-card orange">
+    <div class="kpi-badge">Trial Users</div>
+    <div class="kpi-label">Day-30 Retention</div>
+    <div class="kpi-value">45%</div>
+    <div class="kpi-sub down">▼ 3% vs prior cohort</div>
+  </div>
+  <div class="kpi-card red">
+    <div class="kpi-badge">Live</div>
+    <div class="kpi-label">ARR at Risk</div>
+    <div class="kpi-value">$124K</div>
+    <div class="kpi-sub down">42 High-Risk accounts</div>
+  </div>
+  <div class="kpi-card green">
+    <div class="kpi-badge">Active</div>
+    <div class="kpi-label">Intervention Success</div>
+    <div class="kpi-value">34%</div>
+    <div class="kpi-sub up">▲ 6% vs baseline</div>
+  </div>
+  <div class="kpi-card blue">
+    <div class="kpi-badge">Goal: 100%</div>
+    <div class="kpi-label">Risk Coverage</div>
+    <div class="kpi-value">87%</div>
+    <div class="kpi-sub up">▲ 12% this sprint</div>
+  </div>
+</div>
+
+<!-- Main Grid -->
+<div class="main-grid">
+  <!-- Retention Heatmap -->
+  <div class="card">
+    <div class="card-title">📊 Cohort Retention Heatmap <span>% Users Active by Day</span></div>
+    <div class="heatmap">
+      <table>
+        <tr>
+          <th>Cohort</th><th>Day 1</th><th>Day 7</th><th>Day 14</th><th>Day 21</th><th>Day 30</th><th>Day 60</th><th>Day 90</th>
+        </tr>
+        <tr><td class="h-label">Jan 2024</td><td class="h100">100%</td><td class="h80">78%</td><td class="h70">64%</td><td class="h60">55%</td><td class="h50">47%</td><td class="h40">38%</td><td class="h30">29%</td></tr>
+        <tr><td class="h-label">Feb 2024</td><td class="h100">100%</td><td class="h90">81%</td><td class="h80">68%</td><td class="h70">60%</td><td class="h50">51%</td><td class="h40">41%</td><td class="h30">32%</td></tr>
+        <tr><td class="h-label">Mar 2024</td><td class="h100">100%</td><td class="h80">77%</td><td class="h70">62%</td><td class="h60">53%</td><td class="h50">44%</td><td class="h30">34%</td><td class="h20">26%</td></tr>
+        <tr><td class="h-label">Apr 2024</td><td class="h100">100%</td><td class="h90">83%</td><td class="h80">71%</td><td class="h70">63%</td><td class="h60">55%</td><td class="h40">43%</td><td class="h30">35%</td></tr>
+        <tr><td class="h-label">May 2024</td><td class="h100">100%</td><td class="h80">79%</td><td class="h70">65%</td><td class="h60">56%</td><td class="h50">48%</td><td class="h40">37%</td><td class="h30">—</td></tr>
+        <tr><td class="h-label">Jun 2024</td><td class="h100">100%</td><td class="h90">85%</td><td class="h80">72%</td><td class="h70">64%</td><td class="h60">56%</td><td class="h50">—</td><td class="h30">—</td></tr>
+        <tr><td class="h-label">Jul 2024</td><td class="h100">100%</td><td class="h90">82%</td><td class="h80">70%</td><td class="h70">61%</td><td class="h60">—</td><td class="h30">—</td><td class="h30">—</td></tr>
+      </table>
+    </div>
+    <div style="display:flex;gap:6px;margin-top:12px;align-items:center;font-size:0.65rem;color:#718096;">
+      <span>Low</span>
+      <div style="width:14px;height:10px;background:#9B2C2C;border-radius:2px;"></div>
+      <div style="width:14px;height:10px;background:#E53E3E;border-radius:2px;"></div>
+      <div style="width:14px;height:10px;background:#F97316;border-radius:2px;"></div>
+      <div style="width:14px;height:10px;background:#FBBF24;border-radius:2px;"></div>
+      <div style="width:14px;height:10px;background:#9AE6B4;border-radius:2px;"></div>
+      <div style="width:14px;height:10px;background:#48BB78;border-radius:2px;"></div>
+      <div style="width:14px;height:10px;background:#1A7A4A;border-radius:2px;"></div>
+      <span>High Retention</span>
+    </div>
+  </div>
+
+  <!-- Risk Leaderboard -->
+  <div class="card">
+    <div class="card-title">🚨 Churn Risk Leaderboard <span>Sorted by ARR at Risk</span></div>
+    <div class="leaderboard">
+      <div class="lb-row">
+        <div class="lb-rank">1</div>
+        <div class="lb-info"><div class="lb-name">Nexus Analytics Inc.</div><div class="lb-meta">Enterprise · $499/mo · 0 logins (14d)</div></div>
+        <div class="lb-risk"><div class="risk-score score-high">92</div><div class="risk-bar-wrap"><div class="risk-bar" style="width:92%;background:#E53E3E;"></div></div></div>
+      </div>
+      <div class="lb-row">
+        <div class="lb-rank">2</div>
+        <div class="lb-info"><div class="lb-name">TechFlow Systems</div><div class="lb-meta">Professional · $149/mo · 1 login (21d)</div></div>
+        <div class="lb-risk"><div class="risk-score score-high">88</div><div class="risk-bar-wrap"><div class="risk-bar" style="width:88%;background:#E53E3E;"></div></div></div>
+      </div>
+      <div class="lb-row">
+        <div class="lb-rank">3</div>
+        <div class="lb-info"><div class="lb-name">Bright Horizons SaaS</div><div class="lb-meta">Enterprise · $499/mo · 2 logins (18d)</div></div>
+        <div class="lb-risk"><div class="risk-score score-high">85</div><div class="risk-bar-wrap"><div class="risk-bar" style="width:85%;background:#E53E3E;"></div></div></div>
+      </div>
+      <div class="lb-row">
+        <div class="lb-rank">4</div>
+        <div class="lb-info"><div class="lb-name">DataPulse Corp</div><div class="lb-meta">Professional · $149/mo · 3 logins (10d)</div></div>
+        <div class="lb-risk"><div class="risk-score score-high">79</div><div class="risk-bar-wrap"><div class="risk-bar" style="width:79%;background:#ED8936;"></div></div></div>
+      </div>
+      <div class="lb-row">
+        <div class="lb-rank">5</div>
+        <div class="lb-info"><div class="lb-name">ClearPath Solutions</div><div class="lb-meta">Starter · $49/mo · 4 tickets open</div></div>
+        <div class="lb-risk"><div class="risk-score score-high">77</div><div class="risk-bar-wrap"><div class="risk-bar" style="width:77%;background:#ED8936;"></div></div></div>
+      </div>
+      <div class="lb-row">
+        <div class="lb-rank">6</div>
+        <div class="lb-info"><div class="lb-name">Apex Digital Ltd</div><div class="lb-meta">Professional · $149/mo · 30% onboarding</div></div>
+        <div class="lb-risk"><div class="risk-score score-med">73</div><div class="risk-bar-wrap"><div class="risk-bar" style="width:73%;background:#ED8936;"></div></div></div>
+      </div>
+      <div class="lb-row">
+        <div class="lb-rank">7</div>
+        <div class="lb-info"><div class="lb-name">Nova Ventures</div><div class="lb-meta">Starter · $49/mo · 1.5 min avg session</div></div>
+        <div class="lb-risk"><div class="risk-score score-med">71</div><div class="risk-bar-wrap"><div class="risk-bar" style="width:71%;background:#ED8936;"></div></div></div>
+      </div>
+      <div class="lb-row">
+        <div class="lb-rank">8</div>
+        <div class="lb-info"><div class="lb-name">SkyBridge Technologies</div><div class="lb-meta">Professional · $149/mo · 0 feature use (9d)</div></div>
+        <div class="lb-risk"><div class="risk-score score-med">68</div><div class="risk-bar-wrap"><div class="risk-bar" style="width:68%;background:#ED8936;"></div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bottom Grid -->
+<div class="bottom-grid">
+  <!-- Feature-Retention Chart -->
+  <div class="card">
+    <div class="card-title">⚙️ Feature Adoption vs. Retention Impact <span>30-day retention by feature</span></div>
+    <div class="bar-chart">
+      <div class="bar-row">
+        <div class="bar-label">Report Builder</div>
+        <div class="bar-track"><div class="bar-fill" style="width:82%;background:linear-gradient(90deg,#1A7A4A,#2D9B5E);"><span class="bar-val">82%</span></div></div>
+        <div class="bar-pct" style="font-size:0.68rem;color:#718096;margin-left:4px;min-width:30px;">+37pts</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Team Sharing</div>
+        <div class="bar-track"><div class="bar-fill" style="width:76%;background:linear-gradient(90deg,#0D6EAB,#3182CE);"><span class="bar-val">76%</span></div></div>
+        <div class="bar-pct" style="font-size:0.68rem;color:#718096;margin-left:4px;min-width:30px;">+31pts</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">API Integration</div>
+        <div class="bar-track"><div class="bar-fill" style="width:71%;background:linear-gradient(90deg,#0D6EAB,#3182CE);"><span class="bar-val">71%</span></div></div>
+        <div class="bar-pct" style="font-size:0.68rem;color:#718096;margin-left:4px;min-width:30px;">+26pts</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Dashboard View</div>
+        <div class="bar-track"><div class="bar-fill" style="width:63%;background:linear-gradient(90deg,#805AD5,#9F7AEA);"><span class="bar-val">63%</span></div></div>
+        <div class="bar-pct" style="font-size:0.68rem;color:#718096;margin-left:4px;min-width:30px;">+18pts</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Email Alerts</div>
+        <div class="bar-track"><div class="bar-fill" style="width:55%;background:linear-gradient(90deg,#ED8936,#F6AD55);"><span class="bar-val">55%</span></div></div>
+        <div class="bar-pct" style="font-size:0.68rem;color:#718096;margin-left:4px;min-width:30px;">+10pts</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Data Export</div>
+        <div class="bar-track"><div class="bar-fill" style="width:48%;background:linear-gradient(90deg,#ED8936,#F6AD55);"><span class="bar-val">48%</span></div></div>
+        <div class="bar-pct" style="font-size:0.68rem;color:#718096;margin-left:4px;min-width:30px;">+3pts</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label">Never Used</div>
+        <div class="bar-track"><div class="bar-fill" style="width:25%;background:linear-gradient(90deg,#E53E3E,#FC8181);"><span class="bar-val">25%</span></div></div>
+        <div class="bar-pct" style="font-size:0.68rem;color:#718096;margin-left:4px;min-width:30px;">—</div>
+      </div>
+    </div>
+    <div style="font-size:0.65rem;color:#718096;margin-top:10px;">Report Builder = <strong>Aha Moment</strong>: users who activate it in week 1 retain at 3.3× baseline</div>
+  </div>
+
+  <!-- Risk Segment Donut -->
+  <div class="card">
+    <div class="card-title">🎯 User Risk Segment Distribution <span>500 active users</span></div>
+    <div class="donut-wrap">
+      <svg width="150" height="150" viewBox="0 0 150 150" class="donut">
+        <!-- High Risk: 42 = 8.4% -->
+        <circle cx="75" cy="75" r="55" fill="none" stroke="#E2E8F0" stroke-width="28"/>
+        <!-- Low Risk 61.6% -->
+        <circle cx="75" cy="75" r="55" fill="none" stroke="#48BB78" stroke-width="28"
+          stroke-dasharray="213 133" stroke-dashoffset="0" transform="rotate(-90 75 75)"/>
+        <!-- Medium Risk 30% -->
+        <circle cx="75" cy="75" r="55" fill="none" stroke="#ED8936" stroke-width="28"
+          stroke-dasharray="104 242" stroke-dashoffset="-213" transform="rotate(-90 75 75)"/>
+        <!-- High Risk 8.4% -->
+        <circle cx="75" cy="75" r="55" fill="none" stroke="#E53E3E" stroke-width="28"
+          stroke-dasharray="29 317" stroke-dashoffset="-317" transform="rotate(-90 75 75)"/>
+        <text x="75" y="70" text-anchor="middle" font-size="18" font-weight="800" fill="#1A3C5E">500</text>
+        <text x="75" y="86" text-anchor="middle" font-size="9" fill="#718096">USERS</text>
+      </svg>
+      <div class="legend">
+        <div class="legend-row"><div class="legend-dot" style="background:#48BB78;"></div><div class="legend-label">Low Risk (0–35)</div><div class="legend-val">308 · 61.6%</div></div>
+        <div class="legend-row"><div class="legend-dot" style="background:#ED8936;"></div><div class="legend-label">Medium Risk (36–64)</div><div class="legend-val">150 · 30.0%</div></div>
+        <div class="legend-row"><div class="legend-dot" style="background:#E53E3E;"></div><div class="legend-label">High Risk (65–100)</div><div class="legend-val">42 · 8.4%</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Intervention Tracker + ARR -->
+  <div class="card">
+    <div class="card-title">💬 Intervention Tracker <span>Last 30 Days</span></div>
+    <table class="int-table">
+      <tr><th>Channel</th><th>Sent</th><th>Success</th><th>Rate</th><th>Status</th></tr>
+      <tr><td><span class="badge badge-email">📧 Email</span></td><td>38</td><td>14</td><td class="success">37%</td><td><span class="badge badge-email">Active</span></td></tr>
+      <tr><td><span class="badge badge-app">📱 In-App</span></td><td>24</td><td>8</td><td class="success">33%</td><td><span class="badge badge-app">Active</span></td></tr>
+      <tr><td><span class="badge badge-cs">📞 CS Call</span></td><td>12</td><td>5</td><td class="success">42%</td><td><span class="badge badge-cs">Active</span></td></tr>
+    </table>
+    <div style="margin-top:14px;">
+      <div class="card-title" style="margin-bottom:10px;">💰 ARR at Risk <span>High-Risk Segment</span></div>
+      <div class="arr-breakdown">
+        <div class="arr-item">
+          <div class="arr-item-val" style="color:#E53E3E;">$74K</div>
+          <div class="arr-item-label">Enterprise ARR</div>
+        </div>
+        <div class="arr-item">
+          <div class="arr-item-val" style="color:#ED8936;">$38K</div>
+          <div class="arr-item-label">Professional ARR</div>
+        </div>
+        <div class="arr-item">
+          <div class="arr-item-val" style="color:#805AD5;">$12K</div>
+          <div class="arr-item-label">Starter ARR</div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:10px;padding:10px;background:#FFF5F5;border-radius:8px;border-left:4px solid #E53E3E;">
+        <div style="font-size:1.4rem;font-weight:800;color:#E53E3E;">$124K</div>
+        <div style="font-size:0.68rem;color:#718096;">Total ARR at Risk · 42 accounts</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer-bar">
+  Power BI Dashboard Layout Reference &nbsp;|&nbsp; Churn Prediction Engine — SaaS B2B &nbsp;|&nbsp; Built for: Business Analyst / Product Analyst Portfolio &nbsp;|&nbsp; Data is illustrative
+</div>
+
+</body>
+</html>

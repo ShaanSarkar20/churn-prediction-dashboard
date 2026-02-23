@@ -1,0 +1,501 @@
+user_id,plan_tier,signup_date,industry,acquisition_channel,region,logins_last_30d,feature_breadth_score,support_tickets_30d,onboarding_completion_pct,avg_session_duration_min,days_since_last_login,churn_risk_score,risk_segment,churned,churn_date,mrr_usd,arr_usd
+U0001,Starter,2026-02-04,HR Tech,Referral,Europe,2,4,2,90,4.4,3,38,Medium Risk,Yes,2026-02-21,49,588
+U0002,Free Trial,2025-04-14,FinTech,LinkedIn,Europe,8,4,1,50,12.9,21,13,Low Risk,No,,0,0
+U0003,Free Trial,2025-07-15,E-commerce,Referral,Europe,2,4,0,40,16.5,3,26,Low Risk,No,,0,0
+U0004,Free Trial,2025-06-26,Logistics,Organic Search,India,0,2,1,90,16.6,2,43,Medium Risk,Yes,2026-02-17,0,0
+U0005,Free Trial,2025-09-21,FinTech,Paid Ads,North America,3,3,3,30,16.3,10,44,Medium Risk,No,,0,0
+U0006,Professional,2026-01-11,Logistics,Direct,Europe,5,1,1,40,41.7,10,37,Medium Risk,Yes,2026-02-20,149,1788
+U0007,Professional,2026-01-19,HealthTech,Organic Search,Asia Pacific,3,0,4,60,32.4,2,67,High Risk,Yes,2026-02-17,149,1788
+U0008,Starter,2025-10-04,HealthTech,Paid Ads,LATAM,5,4,1,60,16.6,30,15,Low Risk,No,,49,588
+U0009,Starter,2026-01-23,MarTech,Organic Search,Europe,8,4,1,10,17.5,30,17,Low Risk,No,,49,588
+U0010,Enterprise,2026-02-11,HR Tech,Direct,North America,8,3,0,70,5.5,3,15,Low Risk,No,,499,5988
+U0011,Enterprise,2025-10-05,Logistics,Paid Ads,LATAM,18,4,0,60,27.6,1,2,Low Risk,No,,499,5988
+U0012,Starter,2025-05-21,FinTech,LinkedIn,Asia Pacific,5,1,0,100,36.4,2,28,Low Risk,Yes,2026-02-18,49,588
+U0013,Enterprise,2026-01-04,HR Tech,Product Hunt,North America,35,3,0,70,42.6,1,6,Low Risk,No,,499,5988
+U0014,Starter,2025-10-31,Logistics,Direct,Europe,8,2,2,40,40.5,5,28,Low Risk,Yes,2026-02-22,49,588
+U0015,Free Trial,2025-04-21,Logistics,Paid Ads,LATAM,2,0,1,30,40.8,21,54,Medium Risk,Yes,2026-02-21,0,0
+U0016,Free Trial,2025-06-13,HealthTech,LinkedIn,Europe,8,5,1,30,21.5,3,13,Low Risk,Yes,2026-02-17,0,0
+U0017,Starter,2025-07-15,EdTech,Product Hunt,North America,8,5,0,50,15.6,21,10,Low Risk,No,,49,588
+U0018,Free Trial,2025-07-02,HealthTech,Product Hunt,Europe,2,1,4,50,38.8,5,64,Medium Risk,Yes,2026-02-18,0,0
+U0019,Professional,2025-12-31,MarTech,Paid Ads,Europe,3,3,3,90,7.8,1,43,Medium Risk,No,,149,1788
+U0020,Enterprise,2025-06-29,E-commerce,Product Hunt,LATAM,8,3,0,30,3.1,10,24,Low Risk,Yes,2026-02-20,499,5988
+U0021,Free Trial,2025-04-23,EdTech,LinkedIn,LATAM,1,5,0,30,27.0,10,26,Low Risk,No,,0,0
+U0022,Free Trial,2025-05-01,HealthTech,LinkedIn,LATAM,0,0,2,60,14.6,2,65,High Risk,No,,0,0
+U0023,Free Trial,2025-10-04,EdTech,Paid Ads,Asia Pacific,5,5,4,10,28.1,7,40,Medium Risk,Yes,2026-02-18,0,0
+U0024,Free Trial,2025-10-04,HealthTech,Referral,North America,18,2,0,80,31.8,7,10,Low Risk,No,,0,0
+U0025,Professional,2026-02-12,HR Tech,LinkedIn,Asia Pacific,25,1,3,40,40.1,10,38,Medium Risk,Yes,2026-02-20,149,1788
+U0026,Starter,2025-08-25,HealthTech,Direct,Asia Pacific,5,2,4,10,28.7,14,50,Medium Risk,Yes,2026-02-20,49,588
+U0027,Professional,2025-03-27,E-commerce,Paid Ads,India,5,2,0,10,39.8,21,30,Low Risk,No,,149,1788
+U0028,Professional,2025-04-24,Logistics,Paid Ads,India,1,2,3,80,38.8,21,44,Medium Risk,Yes,2026-02-21,149,1788
+U0029,Professional,2025-08-19,MarTech,LinkedIn,India,35,4,4,30,7.7,14,31,Low Risk,Yes,2026-02-19,149,1788
+U0030,Free Trial,2025-08-30,MarTech,Product Hunt,Europe,2,4,0,90,38.7,2,20,Low Risk,No,,0,0
+U0031,Starter,2025-09-13,MarTech,Paid Ads,Europe,0,1,0,90,43.5,2,48,Medium Risk,No,,49,588
+U0032,Starter,2025-05-18,E-commerce,Organic Search,North America,18,2,1,100,2.2,7,23,Low Risk,No,,49,588
+U0033,Professional,2025-07-08,Logistics,LinkedIn,North America,3,3,0,70,0.6,30,41,Medium Risk,No,,149,1788
+U0034,Professional,2025-03-10,HealthTech,Referral,India,0,3,0,40,38.2,10,40,Medium Risk,Yes,2026-02-20,149,1788
+U0035,Professional,2025-09-02,EdTech,Direct,Asia Pacific,5,1,2,40,33.8,1,42,Medium Risk,No,,149,1788
+U0036,Starter,2026-02-16,E-commerce,Referral,Europe,3,3,2,50,20.2,2,38,Medium Risk,No,,49,588
+U0037,Enterprise,2025-11-22,HR Tech,Organic Search,Asia Pacific,5,3,0,80,33.9,10,14,Low Risk,No,,499,5988
+U0038,Free Trial,2026-02-04,FinTech,Paid Ads,India,8,4,1,90,26.1,10,7,Low Risk,No,,0,0
+U0039,Starter,2025-12-03,HR Tech,Direct,North America,18,4,3,80,10.2,14,14,Low Risk,No,,49,588
+U0040,Starter,2025-05-07,HealthTech,Organic Search,India,1,3,1,60,14.6,10,29,Low Risk,No,,49,588
+U0041,Professional,2025-06-03,EdTech,LinkedIn,India,18,4,1,30,11.5,7,9,Low Risk,No,,149,1788
+U0042,Starter,2025-04-02,HealthTech,Referral,India,0,2,0,40,24.5,1,46,Medium Risk,Yes,2026-02-17,49,588
+U0043,Free Trial,2025-10-30,FinTech,Product Hunt,India,3,3,0,80,17.8,14,24,Low Risk,No,,0,0
+U0044,Free Trial,2025-04-28,EdTech,Product Hunt,North America,25,2,0,90,37.7,5,10,Low Risk,No,,0,0
+U0045,Professional,2025-10-27,EdTech,Paid Ads,Asia Pacific,3,0,0,70,18.5,1,47,Medium Risk,No,,149,1788
+U0046,Free Trial,2025-04-04,Logistics,Organic Search,India,5,3,0,50,39.1,2,20,Low Risk,No,,0,0
+U0047,Free Trial,2025-06-29,E-commerce,Referral,India,2,5,1,80,21.4,10,23,Low Risk,Yes,2026-02-20,0,0
+U0048,Free Trial,2026-01-12,MarTech,Direct,North America,12,5,0,10,7.3,1,19,Low Risk,No,,0,0
+U0049,Starter,2025-10-28,EdTech,Direct,Asia Pacific,12,1,1,70,5.6,14,32,Low Risk,No,,49,588
+U0050,Free Trial,2026-02-03,E-commerce,LinkedIn,India,3,4,0,70,28.4,1,22,Low Risk,No,,0,0
+U0051,Professional,2025-04-15,MarTech,Organic Search,LATAM,12,2,1,40,23.0,3,23,Low Risk,No,,149,1788
+U0052,Professional,2025-12-24,EdTech,Referral,India,8,2,2,100,12.5,14,22,Low Risk,No,,149,1788
+U0053,Starter,2025-07-08,MarTech,Direct,LATAM,2,4,3,20,39.7,2,44,Medium Risk,No,,49,588
+U0054,Starter,2025-08-06,E-commerce,Organic Search,India,18,1,0,80,15.6,21,18,Low Risk,No,,49,588
+U0055,Free Trial,2026-02-11,Logistics,Paid Ads,North America,2,2,1,30,21.7,10,39,Medium Risk,No,,0,0
+U0056,Free Trial,2025-09-19,HealthTech,Product Hunt,Europe,3,3,1,60,19.4,10,29,Low Risk,No,,0,0
+U0057,Professional,2025-10-01,E-commerce,Referral,Europe,1,1,0,60,34.4,2,40,Medium Risk,Yes,2026-02-19,149,1788
+U0058,Free Trial,2025-04-21,MarTech,LinkedIn,LATAM,2,1,0,30,8.5,1,49,Medium Risk,No,,0,0
+U0059,Free Trial,2026-01-20,Logistics,Referral,Europe,8,4,0,10,13.2,5,14,Low Risk,No,,0,0
+U0060,Enterprise,2025-10-10,MarTech,Product Hunt,North America,12,2,0,60,2.9,1,26,Low Risk,No,,499,5988
+U0061,Free Trial,2025-10-12,FinTech,LinkedIn,India,8,4,0,60,20.5,5,6,Low Risk,No,,0,0
+U0062,Enterprise,2025-09-13,Logistics,LinkedIn,North America,8,4,4,30,9.9,10,35,Medium Risk,Yes,2026-02-21,499,5988
+U0063,Starter,2025-11-28,FinTech,Product Hunt,India,8,3,0,40,13.1,21,14,Low Risk,Yes,2026-02-21,49,588
+U0064,Enterprise,2025-04-02,Logistics,Direct,Europe,3,3,1,90,37.3,1,27,Low Risk,Yes,2026-02-20,499,5988
+U0065,Starter,2025-05-01,E-commerce,Product Hunt,North America,5,2,1,40,24.5,3,29,Low Risk,No,,49,588
+U0066,Professional,2025-09-04,Logistics,Referral,North America,1,5,3,60,42.8,30,36,Medium Risk,No,,149,1788
+U0067,Free Trial,2026-01-27,MarTech,Paid Ads,India,5,2,0,100,19.9,14,20,Low Risk,No,,0,0
+U0068,Starter,2025-07-22,E-commerce,Referral,North America,18,2,2,40,42.6,14,24,Low Risk,No,,49,588
+U0069,Starter,2025-09-08,E-commerce,Referral,North America,35,2,1,100,29.8,5,13,Low Risk,No,,49,588
+U0070,Free Trial,2025-08-15,Logistics,Product Hunt,India,12,1,1,90,20.0,10,25,Low Risk,Yes,2026-02-17,0,0
+U0071,Starter,2025-10-17,HR Tech,Paid Ads,Asia Pacific,5,3,0,100,41.1,5,14,Low Risk,Yes,2026-02-16,49,588
+U0072,Free Trial,2025-09-20,Logistics,Direct,Asia Pacific,3,3,1,50,6.9,2,38,Medium Risk,No,,0,0
+U0073,Professional,2025-12-09,MarTech,Organic Search,Asia Pacific,12,4,0,80,12.4,1,4,Low Risk,No,,149,1788
+U0074,Professional,2025-04-26,HR Tech,Product Hunt,Europe,5,3,0,80,17.3,30,14,Low Risk,No,,149,1788
+U0075,Enterprise,2025-10-17,Logistics,Product Hunt,Europe,18,2,0,50,41.1,3,16,Low Risk,No,,499,5988
+U0076,Professional,2025-03-20,HealthTech,Product Hunt,North America,1,5,0,20,38.1,1,30,Low Risk,No,,149,1788
+U0077,Free Trial,2025-12-05,EdTech,Direct,Europe,0,4,0,60,18.2,1,32,Low Risk,No,,0,0
+U0078,Professional,2025-05-19,EdTech,Referral,India,18,0,0,60,41.5,30,27,Low Risk,No,,149,1788
+U0079,Starter,2025-12-28,MarTech,Direct,North America,5,3,4,10,35.9,2,44,Medium Risk,Yes,2026-02-21,49,588
+U0080,Free Trial,2025-07-21,Logistics,Direct,Europe,1,0,3,60,11.2,21,61,Medium Risk,Yes,2026-02-19,0,0
+U0081,Starter,2025-06-26,E-commerce,Direct,North America,18,3,0,60,3.8,30,16,Low Risk,No,,49,588
+U0082,Free Trial,2025-07-14,HR Tech,Referral,India,12,1,0,50,11.1,7,28,Low Risk,No,,0,0
+U0083,Enterprise,2025-09-18,FinTech,Direct,India,2,3,2,70,2.7,7,44,Medium Risk,No,,499,5988
+U0084,Enterprise,2025-09-23,MarTech,Paid Ads,LATAM,12,1,0,30,34.1,14,28,Low Risk,No,,499,5988
+U0085,Free Trial,2025-12-29,HR Tech,Direct,North America,3,2,1,70,4.5,2,45,Medium Risk,No,,0,0
+U0086,Free Trial,2025-12-11,MarTech,LinkedIn,Asia Pacific,5,5,3,30,37.2,5,30,Low Risk,No,,0,0
+U0087,Professional,2025-08-27,MarTech,Organic Search,India,25,1,5,90,32.7,30,38,Medium Risk,No,,149,1788
+U0088,Professional,2025-08-13,FinTech,Product Hunt,North America,2,1,0,70,12.2,3,40,Medium Risk,No,,149,1788
+U0089,Starter,2025-03-08,HealthTech,Product Hunt,North America,8,5,0,60,29.3,7,6,Low Risk,No,,49,588
+U0090,Professional,2025-03-21,EdTech,Organic Search,Europe,0,0,5,20,10.9,5,85,High Risk,Yes,2026-02-20,149,1788
+U0091,Professional,2025-02-25,Logistics,Product Hunt,LATAM,8,1,1,20,22.3,3,35,Medium Risk,No,,149,1788
+U0092,Free Trial,2025-08-11,HealthTech,Product Hunt,India,25,4,0,70,24.7,30,2,Low Risk,No,,0,0
+U0093,Starter,2025-11-11,FinTech,Product Hunt,North America,8,3,1,10,35.5,2,21,Low Risk,Yes,2026-02-18,49,588
+U0094,Free Trial,2025-05-09,HealthTech,LinkedIn,Europe,12,1,2,80,27.0,2,30,Low Risk,No,,0,0
+U0095,Enterprise,2025-05-16,E-commerce,Paid Ads,North America,8,0,0,80,11.1,3,29,Low Risk,Yes,2026-02-22,499,5988
+U0096,Free Trial,2025-07-16,Logistics,Organic Search,North America,5,4,1,20,22.9,30,23,Low Risk,Yes,2026-02-16,0,0
+U0097,Enterprise,2025-03-16,Logistics,Referral,India,8,0,5,80,19.5,1,49,Medium Risk,No,,499,5988
+U0098,Starter,2026-01-06,E-commerce,LinkedIn,Europe,0,2,1,60,15.0,30,45,Medium Risk,No,,49,588
+U0099,Starter,2025-04-13,EdTech,Organic Search,North America,18,3,2,70,10.1,5,14,Low Risk,No,,49,588
+U0100,Free Trial,2025-06-29,EdTech,Product Hunt,North America,3,2,0,100,31.1,5,30,Low Risk,Yes,2026-02-22,0,0
+U0101,Free Trial,2025-12-29,HR Tech,Direct,Asia Pacific,12,3,1,60,15.2,1,13,Low Risk,No,,0,0
+U0102,Professional,2025-07-15,MarTech,Direct,North America,25,3,0,60,10.0,7,6,Low Risk,No,,149,1788
+U0103,Free Trial,2025-05-08,E-commerce,Organic Search,Asia Pacific,5,4,3,100,36.9,7,24,Low Risk,No,,0,0
+U0104,Free Trial,2025-03-17,MarTech,Direct,Asia Pacific,0,2,2,90,16.1,2,48,Medium Risk,Yes,2026-02-17,0,0
+U0105,Starter,2025-12-06,HR Tech,Direct,North America,1,3,0,50,7.5,2,35,Medium Risk,No,,49,588
+U0106,Enterprise,2025-04-17,FinTech,Organic Search,Europe,1,3,2,40,30.0,5,38,Medium Risk,No,,499,5988
+U0107,Free Trial,2025-05-30,FinTech,Referral,India,1,3,1,60,14.2,2,29,Low Risk,No,,0,0
+U0108,Free Trial,2025-11-04,E-commerce,Paid Ads,Europe,12,2,0,50,19.7,1,20,Low Risk,No,,0,0
+U0109,Free Trial,2025-05-06,MarTech,Direct,Asia Pacific,0,4,0,10,41.5,21,40,Medium Risk,No,,0,0
+U0110,Starter,2025-03-26,EdTech,Referral,North America,3,5,0,100,21.0,10,20,Low Risk,No,,49,588
+U0111,Starter,2025-12-24,HealthTech,Product Hunt,LATAM,3,0,3,70,10.4,14,61,Medium Risk,Yes,2026-02-17,49,588
+U0112,Free Trial,2025-05-31,HealthTech,Referral,Asia Pacific,8,4,3,30,7.0,2,29,Low Risk,No,,0,0
+U0113,Professional,2025-03-18,FinTech,Paid Ads,India,5,3,1,70,39.8,7,19,Low Risk,No,,149,1788
+U0114,Free Trial,2025-04-01,E-commerce,Paid Ads,India,0,2,0,40,3.0,5,56,Medium Risk,Yes,2026-02-19,0,0
+U0115,Free Trial,2025-08-12,MarTech,Referral,North America,8,5,0,60,17.6,7,6,Low Risk,No,,0,0
+U0116,Professional,2026-01-26,EdTech,LinkedIn,Europe,3,3,0,10,5.1,21,39,Medium Risk,Yes,2026-02-17,149,1788
+U0117,Free Trial,2025-03-23,HealthTech,Organic Search,Europe,8,5,1,60,16.7,21,9,Low Risk,No,,0,0
+U0118,Professional,2025-03-06,Logistics,Organic Search,Asia Pacific,0,0,2,40,32.7,7,69,High Risk,No,,149,1788
+U0119,Professional,2025-08-30,FinTech,LinkedIn,Europe,18,2,2,70,6.2,10,25,Low Risk,Yes,2026-02-18,149,1788
+U0120,Starter,2025-09-01,MarTech,Paid Ads,LATAM,1,3,1,10,14.2,30,37,Medium Risk,No,,49,588
+U0121,Professional,2025-11-10,HealthTech,Paid Ads,Europe,0,4,0,80,37.7,21,30,Low Risk,Yes,2026-02-20,149,1788
+U0122,Professional,2025-04-06,HealthTech,LinkedIn,India,1,1,2,60,40.7,10,48,Medium Risk,Yes,2026-02-20,149,1788
+U0123,Professional,2025-10-18,EdTech,LinkedIn,Asia Pacific,12,4,0,30,43.5,14,10,Low Risk,No,,149,1788
+U0124,Free Trial,2025-03-06,Logistics,Product Hunt,India,12,4,1,50,7.7,2,18,Low Risk,No,,0,0
+U0125,Professional,2026-01-21,HR Tech,Product Hunt,Asia Pacific,5,1,3,80,13.2,14,42,Medium Risk,Yes,2026-02-18,149,1788
+U0126,Free Trial,2025-07-08,FinTech,Paid Ads,India,18,5,1,50,17.1,3,9,Low Risk,No,,0,0
+U0127,Free Trial,2025-09-06,FinTech,Direct,Asia Pacific,12,1,0,80,31.5,1,22,Low Risk,No,,0,0
+U0128,Starter,2026-02-14,FinTech,Organic Search,Asia Pacific,2,1,4,60,19.3,14,60,Medium Risk,Yes,2026-02-22,49,588
+U0129,Free Trial,2025-07-17,HR Tech,LinkedIn,India,0,4,1,60,28.6,7,35,Medium Risk,No,,0,0
+U0130,Free Trial,2026-02-16,Logistics,Referral,Europe,5,1,2,60,16.5,30,38,Medium Risk,No,,0,0
+U0131,Professional,2025-06-02,Logistics,Organic Search,India,18,0,0,40,33.8,3,31,Low Risk,Yes,2026-02-21,149,1788
+U0132,Professional,2025-04-01,FinTech,LinkedIn,Asia Pacific,1,2,0,70,37.5,10,32,Low Risk,No,,149,1788
+U0133,Starter,2025-11-15,MarTech,Paid Ads,North America,8,5,0,30,35.7,21,10,Low Risk,No,,49,588
+U0134,Free Trial,2025-07-28,MarTech,LinkedIn,India,2,4,0,40,35.2,21,26,Low Risk,No,,0,0
+U0135,Free Trial,2025-08-12,EdTech,Product Hunt,India,18,2,5,50,22.6,30,36,Medium Risk,No,,0,0
+U0136,Professional,2025-07-14,FinTech,Product Hunt,LATAM,35,1,0,20,15.1,2,28,Low Risk,No,,149,1788
+U0137,Professional,2025-11-23,HR Tech,Product Hunt,Asia Pacific,5,4,4,60,19.9,7,32,Low Risk,No,,149,1788
+U0138,Free Trial,2025-03-10,HR Tech,Product Hunt,Asia Pacific,5,4,0,10,38.3,10,20,Low Risk,No,,0,0
+U0139,Free Trial,2025-10-19,MarTech,Direct,Asia Pacific,3,5,0,20,20.5,3,30,Low Risk,No,,0,0
+U0140,Free Trial,2025-12-08,Logistics,Referral,India,3,2,5,10,8.8,5,65,High Risk,No,,0,0
+U0141,Free Trial,2025-10-06,HR Tech,Product Hunt,Europe,35,2,4,50,6.0,21,41,Medium Risk,No,,0,0
+U0142,Professional,2025-07-04,FinTech,Direct,Asia Pacific,8,4,1,40,13.8,1,13,Low Risk,No,,149,1788
+U0143,Professional,2025-11-19,MarTech,Referral,LATAM,2,5,2,30,22.5,3,34,Low Risk,No,,149,1788
+U0144,Starter,2025-05-10,HealthTech,LinkedIn,North America,0,2,2,50,18.8,3,54,Medium Risk,No,,49,588
+U0145,Free Trial,2025-09-07,HR Tech,Organic Search,India,5,3,0,80,25.0,7,14,Low Risk,No,,0,0
+U0146,Free Trial,2025-06-04,MarTech,Organic Search,North America,5,2,0,90,10.5,30,20,Low Risk,No,,0,0
+U0147,Free Trial,2026-01-07,E-commerce,Paid Ads,LATAM,2,3,1,20,29.0,7,37,Medium Risk,No,,0,0
+U0148,Free Trial,2025-04-03,HR Tech,LinkedIn,Asia Pacific,12,3,3,10,2.5,7,42,Medium Risk,No,,0,0
+U0149,Professional,2025-04-30,EdTech,LinkedIn,North America,5,3,0,100,22.0,14,14,Low Risk,No,,149,1788
+U0150,Free Trial,2026-01-10,HR Tech,Organic Search,Europe,3,3,0,60,14.4,10,26,Low Risk,No,,0,0
+U0151,Professional,2025-07-27,HealthTech,Referral,LATAM,5,2,1,40,11.5,1,29,Low Risk,No,,149,1788
+U0152,Starter,2025-04-07,EdTech,Paid Ads,Europe,12,5,2,30,7.6,30,23,Low Risk,No,,49,588
+U0153,Professional,2025-06-07,FinTech,Organic Search,India,5,5,0,40,2.7,5,26,Low Risk,No,,149,1788
+U0154,Professional,2025-06-21,E-commerce,LinkedIn,North America,12,2,3,70,34.5,3,30,Low Risk,No,,149,1788
+U0155,Starter,2025-11-09,E-commerce,LinkedIn,Asia Pacific,0,3,2,40,44.5,10,48,Medium Risk,Yes,2026-02-22,49,588
+U0156,Starter,2025-08-27,Logistics,Referral,Europe,2,3,1,10,6.6,3,42,Medium Risk,No,,49,588
+U0157,Starter,2025-04-12,Logistics,Paid Ads,Asia Pacific,25,2,0,60,38.0,7,12,Low Risk,No,,49,588
+U0158,Starter,2025-06-11,HR Tech,LinkedIn,Asia Pacific,5,0,0,20,19.0,2,45,Medium Risk,No,,49,588
+U0159,Professional,2025-03-31,FinTech,LinkedIn,India,2,3,5,60,10.6,1,46,Medium Risk,No,,149,1788
+U0160,Starter,2025-04-05,MarTech,Product Hunt,Europe,12,1,1,70,9.0,5,32,Low Risk,No,,49,588
+U0161,Starter,2025-11-04,EdTech,LinkedIn,LATAM,25,4,2,10,6.6,2,23,Low Risk,No,,49,588
+U0162,Professional,2025-05-23,EdTech,Referral,Europe,5,3,1,70,39.1,10,19,Low Risk,No,,149,1788
+U0163,Free Trial,2025-06-14,HealthTech,Paid Ads,Asia Pacific,5,1,5,40,13.4,2,54,Medium Risk,No,,0,0
+U0164,Free Trial,2025-08-22,Logistics,Direct,Asia Pacific,2,3,1,90,18.1,3,27,Low Risk,No,,0,0
+U0165,Free Trial,2026-01-26,E-commerce,Direct,North America,3,2,0,50,9.5,5,41,Medium Risk,No,,0,0
+U0166,Professional,2025-12-08,FinTech,LinkedIn,LATAM,2,0,4,30,10.9,1,71,High Risk,Yes,2026-02-19,149,1788
+U0167,Free Trial,2025-12-08,FinTech,LinkedIn,Europe,3,5,3,50,9.4,30,45,Medium Risk,Yes,2026-02-17,0,0
+U0168,Free Trial,2026-01-02,HR Tech,LinkedIn,Europe,5,4,4,90,8.3,21,35,Medium Risk,Yes,2026-02-22,0,0
+U0169,Enterprise,2025-07-28,MarTech,Product Hunt,Europe,25,5,4,90,0.9,7,35,Medium Risk,Yes,2026-02-20,499,5988
+U0170,Free Trial,2025-03-25,Logistics,LinkedIn,India,18,1,1,40,36.5,3,27,Low Risk,No,,0,0
+U0171,Starter,2025-11-13,FinTech,Direct,Asia Pacific,12,3,2,30,38.6,21,22,Low Risk,No,,49,588
+U0172,Starter,2026-01-03,EdTech,Direct,North America,2,1,0,30,12.1,2,44,Medium Risk,No,,49,588
+U0173,Enterprise,2025-09-15,Logistics,Direct,LATAM,0,3,2,10,5.8,2,57,Medium Risk,Yes,2026-02-18,499,5988
+U0174,Enterprise,2025-09-10,HR Tech,Organic Search,Asia Pacific,3,1,4,50,20.7,30,64,Medium Risk,Yes,2026-02-17,499,5988
+U0175,Starter,2025-06-20,MarTech,LinkedIn,Europe,12,3,1,80,23.9,5,11,Low Risk,No,,49,588
+U0176,Enterprise,2025-12-21,FinTech,LinkedIn,LATAM,2,3,0,80,20.2,10,24,Low Risk,No,,499,5988
+U0177,Starter,2025-05-31,EdTech,Organic Search,India,1,2,1,60,30.4,2,35,Medium Risk,Yes,2026-02-20,49,588
+U0178,Professional,2025-10-28,Logistics,Organic Search,North America,3,4,1,10,40.3,30,33,Low Risk,No,,149,1788
+U0179,Free Trial,2025-11-16,MarTech,Paid Ads,India,3,5,1,90,17.3,1,23,Low Risk,No,,0,0
+U0180,Professional,2025-12-10,HR Tech,Referral,North America,1,3,1,70,10.4,1,29,Low Risk,Yes,2026-02-20,149,1788
+U0181,Starter,2025-05-14,EdTech,LinkedIn,India,12,1,0,40,42.2,10,28,Low Risk,Yes,2026-02-16,49,588
+U0182,Professional,2025-04-08,MarTech,Organic Search,Europe,2,1,0,60,31.8,1,40,Medium Risk,No,,149,1788
+U0183,Starter,2025-10-20,Logistics,Paid Ads,North America,1,5,0,90,26.1,7,20,Low Risk,No,,49,588
+U0184,Professional,2025-10-18,E-commerce,Paid Ads,LATAM,2,2,0,100,39.6,21,30,Low Risk,No,,149,1788
+U0185,Starter,2025-06-08,FinTech,Referral,India,12,2,1,20,17.3,10,27,Low Risk,No,,49,588
+U0186,Professional,2025-09-16,MarTech,Direct,Europe,12,5,1,100,25.3,1,7,Low Risk,No,,149,1788
+U0187,Free Trial,2025-03-22,FinTech,Product Hunt,Asia Pacific,1,4,0,40,30.5,7,26,Low Risk,No,,0,0
+U0188,Free Trial,2025-04-22,HR Tech,Direct,LATAM,2,1,4,40,41.0,2,64,Medium Risk,Yes,2026-02-17,0,0
+U0189,Free Trial,2025-06-16,HealthTech,Direct,LATAM,8,2,0,40,13.1,5,20,Low Risk,No,,0,0
+U0190,Free Trial,2025-08-16,Logistics,Product Hunt,India,1,5,1,80,41.2,3,23,Low Risk,No,,0,0
+U0191,Starter,2025-10-26,HR Tech,Paid Ads,North America,2,5,1,50,7.3,3,34,Low Risk,No,,49,588
+U0192,Professional,2025-06-06,Logistics,Direct,Asia Pacific,2,4,5,70,22.3,1,42,Medium Risk,No,,149,1788
+U0193,Free Trial,2025-05-13,EdTech,Paid Ads,LATAM,35,5,1,80,3.8,14,13,Low Risk,Yes,2026-02-22,0,0
+U0194,Starter,2025-03-31,HealthTech,Organic Search,Europe,0,3,0,60,30.2,7,36,Medium Risk,No,,49,588
+U0195,Starter,2026-02-13,Logistics,LinkedIn,India,0,3,0,100,1.3,14,49,Medium Risk,No,,49,588
+U0196,Professional,2025-11-17,FinTech,Organic Search,LATAM,1,1,1,80,12.4,3,41,Medium Risk,No,,149,1788
+U0197,Starter,2025-05-03,HealthTech,Direct,Europe,2,4,0,100,29.4,1,20,Low Risk,No,,49,588
+U0198,Starter,2025-06-18,FinTech,Direct,North America,8,0,3,70,15.2,30,45,Medium Risk,No,,49,588
+U0199,Professional,2026-01-26,HealthTech,Paid Ads,LATAM,5,0,0,90,40.5,7,35,Medium Risk,Yes,2026-02-16,149,1788
+U0200,Free Trial,2025-11-02,Logistics,Paid Ads,India,25,2,1,60,38.3,10,15,Low Risk,No,,0,0
+U0201,Starter,2025-12-07,MarTech,Direct,North America,5,5,0,50,37.8,3,16,Low Risk,No,,49,588
+U0202,Enterprise,2025-07-28,MarTech,Referral,North America,8,4,1,30,25.1,3,13,Low Risk,No,,499,5988
+U0203,Starter,2025-08-06,FinTech,LinkedIn,Asia Pacific,12,4,0,20,32.2,7,14,Low Risk,No,,49,588
+U0204,Free Trial,2025-12-24,FinTech,Organic Search,Asia Pacific,5,4,0,20,19.7,5,20,Low Risk,No,,0,0
+U0205,Free Trial,2026-01-02,E-commerce,LinkedIn,North America,5,4,3,10,18.9,14,34,Low Risk,No,,0,0
+U0206,Starter,2025-10-15,Logistics,LinkedIn,Europe,8,1,0,40,7.0,1,33,Low Risk,Yes,2026-02-20,49,588
+U0207,Starter,2026-01-08,E-commerce,Referral,Europe,8,3,1,50,6.5,1,22,Low Risk,No,,49,588
+U0208,Professional,2025-08-06,MarTech,Referral,India,3,4,3,100,6.6,3,39,Medium Risk,No,,149,1788
+U0209,Free Trial,2025-09-09,HealthTech,Product Hunt,Asia Pacific,2,3,1,60,11.3,3,29,Low Risk,No,,0,0
+U0210,Starter,2025-12-20,Logistics,Paid Ads,LATAM,35,1,2,10,32.9,30,36,Medium Risk,Yes,2026-02-16,49,588
+U0211,Free Trial,2025-02-27,FinTech,Product Hunt,India,1,2,0,20,19.3,3,40,Medium Risk,No,,0,0
+U0212,Starter,2025-04-24,EdTech,LinkedIn,LATAM,25,4,1,10,43.6,10,13,Low Risk,No,,49,588
+U0213,Starter,2026-01-04,FinTech,Paid Ads,Asia Pacific,1,3,1,70,29.3,30,29,Low Risk,No,,49,588
+U0214,Professional,2025-12-24,FinTech,Organic Search,Asia Pacific,2,4,1,70,10.3,3,25,Low Risk,No,,149,1788
+U0215,Professional,2025-02-28,Logistics,Paid Ads,Asia Pacific,35,3,0,90,4.3,14,14,Low Risk,No,,149,1788
+U0216,Free Trial,2025-08-25,EdTech,Paid Ads,LATAM,5,3,1,70,14.7,2,19,Low Risk,No,,0,0
+U0217,Free Trial,2025-08-25,HR Tech,Organic Search,Europe,25,4,1,60,15.2,3,5,Low Risk,No,,0,0
+U0218,Professional,2025-03-31,HealthTech,Paid Ads,India,3,4,3,50,19.6,1,40,Medium Risk,Yes,2026-02-20,149,1788
+U0219,Professional,2026-01-15,Logistics,Organic Search,LATAM,2,2,1,40,38.9,5,39,Medium Risk,No,,149,1788
+U0220,Starter,2025-04-10,EdTech,LinkedIn,North America,3,4,1,80,31.9,2,23,Low Risk,No,,49,588
+U0221,Free Trial,2025-12-10,E-commerce,Organic Search,Europe,3,1,2,60,19.1,1,48,Medium Risk,Yes,2026-02-21,0,0
+U0222,Starter,2025-05-17,HR Tech,Direct,Europe,5,3,0,40,20.6,1,20,Low Risk,No,,49,588
+U0223,Free Trial,2025-12-09,HealthTech,Product Hunt,LATAM,5,3,2,50,37.9,5,28,Low Risk,Yes,2026-02-22,0,0
+U0224,Professional,2025-10-27,E-commerce,Organic Search,Asia Pacific,2,2,2,60,34.9,5,40,Medium Risk,No,,149,1788
+U0225,Starter,2025-10-02,MarTech,LinkedIn,Asia Pacific,5,4,2,50,10.2,3,24,Low Risk,No,,49,588
+U0226,Professional,2025-10-13,E-commerce,Organic Search,India,2,4,0,90,5.7,14,25,Low Risk,Yes,2026-02-17,149,1788
+U0227,Starter,2025-08-21,MarTech,Direct,LATAM,8,1,0,30,9.7,1,33,Low Risk,No,,49,588
+U0228,Free Trial,2025-05-17,HealthTech,Referral,Asia Pacific,2,2,3,100,30.7,1,44,Medium Risk,No,,0,0
+U0229,Professional,2026-01-17,E-commerce,Direct,Europe,8,1,0,40,11.5,21,28,Low Risk,No,,149,1788
+U0230,Free Trial,2025-03-30,E-commerce,Direct,India,3,0,2,80,18.4,10,53,Medium Risk,No,,0,0
+U0231,Professional,2025-06-29,EdTech,Referral,LATAM,0,4,2,70,20.9,10,40,Medium Risk,Yes,2026-02-22,149,1788
+U0232,Professional,2025-07-28,HealthTech,Product Hunt,Europe,5,2,0,60,6.3,21,27,Low Risk,No,,149,1788
+U0233,Professional,2026-01-23,FinTech,Organic Search,India,0,5,0,50,44.6,3,36,Medium Risk,No,,149,1788
+U0234,Enterprise,2025-03-21,E-commerce,Paid Ads,Asia Pacific,1,2,0,70,29.4,1,32,Low Risk,No,,499,5988
+U0235,Professional,2025-10-20,EdTech,Direct,North America,8,0,1,20,10.6,10,42,Medium Risk,Yes,2026-02-17,149,1788
+U0236,Free Trial,2025-12-17,MarTech,Product Hunt,Europe,5,1,0,80,5.1,3,33,Low Risk,No,,0,0
+U0237,Starter,2025-12-10,HR Tech,Direct,Europe,0,3,1,30,16.1,2,43,Medium Risk,No,,49,588
+U0238,Enterprise,2025-04-07,HR Tech,Product Hunt,Europe,1,1,2,60,17.6,30,48,Medium Risk,Yes,2026-02-21,499,5988
+U0239,Free Trial,2025-03-23,FinTech,Paid Ads,LATAM,8,4,0,100,1.7,21,19,Low Risk,No,,0,0
+U0240,Free Trial,2025-04-12,Logistics,Paid Ads,India,2,0,3,100,22.5,1,59,Medium Risk,Yes,2026-02-18,0,0
+U0241,Free Trial,2026-02-10,E-commerce,Referral,Europe,3,4,1,60,8.2,5,30,Low Risk,No,,0,0
+U0242,Free Trial,2025-04-22,FinTech,Organic Search,Asia Pacific,2,5,4,50,13.2,10,46,Medium Risk,No,,0,0
+U0243,Starter,2025-07-26,FinTech,Direct,LATAM,5,1,0,10,41.5,30,38,Medium Risk,Yes,2026-02-20,49,588
+U0244,Starter,2025-03-29,MarTech,Direct,North America,3,2,4,30,11.4,30,56,Medium Risk,Yes,2026-02-18,49,588
+U0245,Starter,2025-09-11,HR Tech,Direct,Europe,1,4,2,30,42.9,5,34,Low Risk,No,,49,588
+U0246,Professional,2025-11-23,E-commerce,Paid Ads,Asia Pacific,8,1,3,40,19.6,5,42,Medium Risk,Yes,2026-02-18,149,1788
+U0247,Starter,2025-06-07,EdTech,LinkedIn,Asia Pacific,0,4,0,20,34.9,21,40,Medium Risk,No,,49,588
+U0248,Free Trial,2025-06-01,FinTech,Organic Search,North America,2,3,0,20,41.9,21,34,Low Risk,No,,0,0
+U0249,Enterprise,2025-03-18,EdTech,Paid Ads,Asia Pacific,2,5,0,80,25.9,1,20,Low Risk,No,,499,5988
+U0250,Free Trial,2025-10-25,MarTech,LinkedIn,North America,25,0,1,40,38.1,3,34,Low Risk,No,,0,0
+U0251,Free Trial,2025-11-06,E-commerce,LinkedIn,Asia Pacific,8,1,0,100,44.9,14,22,Low Risk,No,,0,0
+U0252,Starter,2025-10-14,HealthTech,Organic Search,India,0,3,1,70,0.9,3,54,Medium Risk,No,,49,588
+U0253,Starter,2025-09-12,FinTech,Paid Ads,LATAM,35,2,5,100,6.8,2,35,Medium Risk,Yes,2026-02-21,49,588
+U0254,Professional,2025-05-26,EdTech,Direct,Asia Pacific,5,4,1,60,28.9,3,15,Low Risk,No,,149,1788
+U0255,Free Trial,2025-03-14,HealthTech,Paid Ads,Asia Pacific,2,2,3,70,33.2,2,46,Medium Risk,Yes,2026-02-22,0,0
+U0256,Enterprise,2025-12-09,MarTech,LinkedIn,North America,1,1,1,50,24.3,30,47,Medium Risk,Yes,2026-02-20,499,5988
+U0257,Starter,2025-12-17,FinTech,Paid Ads,Asia Pacific,12,3,0,80,15.1,1,8,Low Risk,No,,49,588
+U0258,Starter,2025-05-30,FinTech,Direct,Asia Pacific,2,5,0,50,20.6,10,26,Low Risk,No,,49,588
+U0259,Starter,2025-12-07,FinTech,Organic Search,North America,12,5,0,80,17.1,7,4,Low Risk,No,,49,588
+U0260,Starter,2025-10-07,MarTech,Organic Search,North America,35,1,1,80,4.6,21,31,Low Risk,No,,49,588
+U0261,Free Trial,2025-06-25,FinTech,Paid Ads,LATAM,3,4,1,50,19.5,3,29,Low Risk,No,,0,0
+U0262,Free Trial,2025-07-03,HealthTech,Organic Search,LATAM,8,1,0,50,25.0,1,28,Low Risk,No,,0,0
+U0263,Free Trial,2025-11-06,HR Tech,LinkedIn,Europe,8,4,2,100,35.3,3,12,Low Risk,No,,0,0
+U0264,Starter,2025-05-03,Logistics,Referral,India,2,0,1,10,36.6,2,58,Medium Risk,No,,49,588
+U0265,Starter,2025-08-17,MarTech,LinkedIn,Europe,35,1,2,40,36.8,21,32,Low Risk,Yes,2026-02-21,49,588
+U0266,Starter,2025-08-02,E-commerce,Paid Ads,Europe,2,2,2,40,26.8,10,44,Medium Risk,Yes,2026-02-18,49,588
+U0267,Starter,2025-05-04,HealthTech,Product Hunt,LATAM,3,3,0,30,10.2,5,30,Low Risk,Yes,2026-02-18,49,588
+U0268,Free Trial,2025-12-12,E-commerce,Direct,Europe,18,4,0,10,26.6,21,10,Low Risk,No,,0,0
+U0269,Professional,2025-08-14,FinTech,Referral,India,5,2,0,100,33.1,3,20,Low Risk,No,,149,1788
+U0270,Starter,2025-09-07,HealthTech,Direct,LATAM,8,5,2,30,26.7,1,18,Low Risk,No,,49,588
+U0271,Professional,2025-12-13,HealthTech,Direct,North America,25,5,0,100,43.5,1,0,Low Risk,No,,149,1788
+U0272,Enterprise,2025-04-09,HealthTech,Direct,LATAM,1,3,0,10,15.9,2,34,Low Risk,No,,499,5988
+U0273,Enterprise,2025-03-10,HR Tech,Direct,Asia Pacific,5,2,0,10,11.9,1,30,Low Risk,Yes,2026-02-19,499,5988
+U0274,Starter,2025-07-17,HealthTech,Product Hunt,India,18,2,0,80,35.6,7,10,Low Risk,No,,49,588
+U0275,Free Trial,2025-06-30,FinTech,Organic Search,Asia Pacific,0,2,0,40,40.0,1,46,Medium Risk,Yes,2026-02-22,0,0
+U0276,Free Trial,2025-04-08,EdTech,Direct,North America,3,3,1,50,2.9,3,43,Medium Risk,No,,0,0
+U0277,Starter,2025-05-09,HR Tech,Direct,LATAM,2,2,0,10,25.9,14,40,Medium Risk,Yes,2026-02-20,49,588
+U0278,Free Trial,2026-01-03,E-commerce,Direct,LATAM,5,0,0,60,44.0,5,37,Medium Risk,Yes,2026-02-16,0,0
+U0279,Starter,2025-06-11,HR Tech,Referral,North America,8,2,0,50,8.8,1,25,Low Risk,No,,49,588
+U0280,Free Trial,2025-10-02,Logistics,Organic Search,Europe,12,3,0,40,24.6,30,14,Low Risk,No,,0,0
+U0281,Starter,2025-08-02,MarTech,LinkedIn,India,25,3,4,60,11.0,2,26,Low Risk,No,,49,588
+U0282,Professional,2026-01-30,Logistics,LinkedIn,LATAM,12,3,1,20,34.2,1,21,Low Risk,No,,149,1788
+U0283,Enterprise,2025-11-10,HealthTech,Organic Search,India,0,3,0,80,7.1,7,39,Medium Risk,Yes,2026-02-17,499,5988
+U0284,Enterprise,2026-01-13,FinTech,Product Hunt,LATAM,3,2,0,50,39.4,14,36,Medium Risk,No,,499,5988
+U0285,Starter,2025-07-17,FinTech,Product Hunt,Europe,1,3,2,90,41.7,7,32,Low Risk,Yes,2026-02-20,49,588
+U0286,Professional,2025-08-24,EdTech,Referral,India,8,3,1,30,18.4,7,17,Low Risk,No,,149,1788
+U0287,Starter,2025-07-29,E-commerce,Direct,Europe,0,3,0,40,15.5,14,40,Medium Risk,Yes,2026-02-16,49,588
+U0288,Starter,2025-02-25,HR Tech,Organic Search,Europe,1,5,1,80,12.5,3,23,Low Risk,No,,49,588
+U0289,Free Trial,2025-10-31,MarTech,Product Hunt,India,12,4,3,60,7.6,2,25,Low Risk,No,,0,0
+U0290,Free Trial,2025-05-24,Logistics,Organic Search,Europe,2,4,3,30,20.8,21,40,Medium Risk,No,,0,0
+U0291,Free Trial,2025-06-24,Logistics,Product Hunt,North America,8,1,1,50,43.2,5,31,Low Risk,No,,0,0
+U0292,Free Trial,2025-10-07,HR Tech,Direct,North America,2,2,0,60,43.4,21,32,Low Risk,No,,0,0
+U0293,Professional,2025-10-02,HR Tech,Product Hunt,LATAM,0,4,2,10,41.1,7,48,Medium Risk,No,,149,1788
+U0294,Free Trial,2025-10-10,Logistics,Referral,Asia Pacific,3,2,0,30,21.3,10,36,Medium Risk,No,,0,0
+U0295,Starter,2025-12-26,FinTech,LinkedIn,Asia Pacific,5,3,0,70,21.9,3,16,Low Risk,No,,49,588
+U0296,Free Trial,2025-09-28,E-commerce,Direct,Asia Pacific,2,3,0,10,38.7,14,34,Low Risk,No,,0,0
+U0297,Free Trial,2025-12-07,HR Tech,Organic Search,India,35,2,1,50,2.1,10,29,Low Risk,No,,0,0
+U0298,Free Trial,2025-10-26,HR Tech,LinkedIn,India,18,3,1,80,37.9,21,7,Low Risk,No,,0,0
+U0299,Free Trial,2025-12-13,HR Tech,Referral,LATAM,12,1,2,40,4.5,3,46,Medium Risk,No,,0,0
+U0300,Free Trial,2025-08-31,E-commerce,Referral,LATAM,2,4,1,90,26.5,30,23,Low Risk,Yes,2026-02-21,0,0
+U0301,Starter,2025-03-05,EdTech,LinkedIn,Asia Pacific,3,4,0,100,15.7,30,20,Low Risk,No,,49,588
+U0302,Enterprise,2025-12-05,E-commerce,Direct,Europe,12,3,1,30,28.7,1,17,Low Risk,No,,499,5988
+U0303,Professional,2025-11-22,Logistics,Paid Ads,India,12,4,0,50,19.6,3,10,Low Risk,No,,149,1788
+U0304,Free Trial,2025-05-19,HealthTech,Direct,Asia Pacific,25,5,2,60,1.3,1,25,Low Risk,No,,0,0
+U0305,Free Trial,2025-08-24,E-commerce,Paid Ads,North America,3,3,0,80,13.8,2,24,Low Risk,No,,0,0
+U0306,Starter,2025-08-28,EdTech,Direct,Europe,3,5,0,30,42.7,21,26,Low Risk,No,,49,588
+U0307,Free Trial,2025-12-11,HealthTech,Direct,North America,5,1,0,70,2.2,21,40,Medium Risk,Yes,2026-02-18,0,0
+U0308,Starter,2025-04-18,FinTech,Direct,North America,8,0,2,50,17.4,5,43,Medium Risk,No,,49,588
+U0309,Free Trial,2025-02-26,HR Tech,Direct,North America,3,3,2,40,27.5,1,38,Medium Risk,No,,0,0
+U0310,Free Trial,2025-04-06,FinTech,Referral,North America,12,3,1,80,37.5,30,11,Low Risk,No,,0,0
+U0311,Starter,2025-11-26,FinTech,LinkedIn,India,18,3,1,30,1.1,1,28,Low Risk,Yes,2026-02-18,49,588
+U0312,Professional,2025-12-02,FinTech,LinkedIn,North America,8,1,0,30,44.5,2,28,Low Risk,No,,149,1788
+U0313,Free Trial,2025-11-19,MarTech,Organic Search,Asia Pacific,3,3,1,20,38.4,21,37,Medium Risk,Yes,2026-02-21,0,0
+U0314,Professional,2025-11-21,E-commerce,Referral,India,25,2,2,40,15.8,1,24,Low Risk,No,,149,1788
+U0315,Starter,2025-08-03,HR Tech,Product Hunt,India,8,4,0,70,3.1,30,16,Low Risk,No,,49,588
+U0316,Starter,2025-04-20,EdTech,LinkedIn,India,2,2,0,10,31.0,14,40,Medium Risk,No,,49,588
+U0317,Free Trial,2025-06-12,FinTech,Product Hunt,India,0,2,0,70,30.7,14,42,Medium Risk,No,,0,0
+U0318,Starter,2025-03-11,MarTech,Referral,LATAM,5,4,0,70,11.6,3,12,Low Risk,No,,49,588
+U0319,Starter,2025-05-07,Logistics,Organic Search,North America,8,1,3,80,39.2,1,36,Medium Risk,No,,49,588
+U0320,Free Trial,2025-09-27,FinTech,LinkedIn,Europe,5,2,3,10,20.3,7,44,Medium Risk,Yes,2026-02-19,0,0
+U0321,Starter,2025-12-18,EdTech,Direct,North America,1,2,1,10,4.5,7,53,Medium Risk,No,,49,588
+U0322,Free Trial,2025-06-01,Logistics,Paid Ads,India,25,2,0,30,20.7,7,16,Low Risk,No,,0,0
+U0323,Starter,2025-03-17,E-commerce,Direct,India,1,4,0,40,37.4,30,26,Low Risk,No,,49,588
+U0324,Starter,2025-12-24,FinTech,Paid Ads,India,1,4,2,20,27.7,2,38,Medium Risk,No,,49,588
+U0325,Starter,2025-06-27,MarTech,Paid Ads,Asia Pacific,1,2,4,80,26.7,14,50,Medium Risk,No,,49,588
+U0326,Professional,2025-06-03,HealthTech,Product Hunt,North America,5,0,4,80,22.0,5,55,Medium Risk,No,,149,1788
+U0327,Free Trial,2025-04-26,HealthTech,Direct,Europe,1,3,1,40,39.7,3,33,Low Risk,No,,0,0
+U0328,Professional,2025-10-12,E-commerce,Product Hunt,Asia Pacific,35,3,0,50,31.7,10,10,Low Risk,No,,149,1788
+U0329,Professional,2025-09-09,HR Tech,Direct,LATAM,8,1,1,40,15.9,10,31,Low Risk,No,,149,1788
+U0330,Professional,2025-11-17,Logistics,LinkedIn,Asia Pacific,8,4,1,60,42.4,10,9,Low Risk,No,,149,1788
+U0331,Professional,2025-05-19,E-commerce,Product Hunt,North America,5,0,0,70,9.4,10,42,Medium Risk,Yes,2026-02-20,149,1788
+U0332,Professional,2025-12-04,MarTech,Organic Search,Asia Pacific,2,3,0,50,27.9,10,30,Low Risk,No,,149,1788
+U0333,Free Trial,2025-03-22,Logistics,Product Hunt,Europe,5,4,2,70,2.6,3,30,Low Risk,No,,0,0
+U0334,Professional,2025-03-03,E-commerce,LinkedIn,North America,0,2,1,80,39.2,14,43,Medium Risk,No,,149,1788
+U0335,Professional,2025-03-22,E-commerce,LinkedIn,LATAM,8,1,2,30,20.5,30,36,Medium Risk,Yes,2026-02-21,149,1788
+U0336,Professional,2025-12-17,EdTech,Organic Search,India,2,2,0,80,0.8,5,45,Medium Risk,No,,149,1788
+U0337,Free Trial,2025-09-04,Logistics,Organic Search,LATAM,12,2,2,60,3.7,10,34,Low Risk,No,,0,0
+U0338,Enterprise,2025-05-26,FinTech,LinkedIn,Europe,3,3,0,30,10.0,3,30,Low Risk,No,,499,5988
+U0339,Free Trial,2025-04-06,Logistics,Product Hunt,LATAM,12,5,0,70,20.3,21,6,Low Risk,No,,0,0
+U0340,Starter,2026-01-27,HR Tech,Referral,India,18,5,0,60,13.1,21,2,Low Risk,No,,49,588
+U0341,Starter,2025-06-01,EdTech,Product Hunt,North America,2,3,0,20,4.8,30,44,Medium Risk,No,,49,588
+U0342,Starter,2025-04-02,FinTech,Paid Ads,Europe,18,2,0,60,31.8,30,12,Low Risk,No,,49,588
+U0343,Starter,2026-01-11,HR Tech,Direct,Europe,0,4,0,10,8.4,2,45,Medium Risk,Yes,2026-02-16,49,588
+U0344,Free Trial,2025-10-07,EdTech,Product Hunt,India,8,2,0,70,24.3,7,16,Low Risk,No,,0,0
+U0345,Professional,2025-04-23,FinTech,Direct,North America,3,3,0,70,27.5,2,26,Low Risk,No,,149,1788
+U0346,Starter,2025-03-15,FinTech,Product Hunt,Europe,5,1,0,80,24.8,30,28,Low Risk,Yes,2026-02-17,49,588
+U0347,Professional,2025-03-22,E-commerce,Organic Search,LATAM,18,1,0,60,18.0,5,20,Low Risk,Yes,2026-02-21,149,1788
+U0348,Professional,2025-08-24,HealthTech,Product Hunt,LATAM,1,1,1,30,5.6,10,52,Medium Risk,No,,149,1788
+U0349,Free Trial,2025-05-11,EdTech,Direct,LATAM,0,3,0,30,26.3,30,40,Medium Risk,Yes,2026-02-17,0,0
+U0350,Professional,2025-12-27,E-commerce,LinkedIn,North America,18,2,1,60,14.1,7,15,Low Risk,No,,149,1788
+U0351,Starter,2025-09-08,EdTech,Paid Ads,North America,3,4,2,70,12.8,3,30,Low Risk,No,,49,588
+U0352,Free Trial,2025-06-16,EdTech,Product Hunt,Asia Pacific,12,3,0,70,4.1,2,20,Low Risk,No,,0,0
+U0353,Professional,2025-11-08,E-commerce,Direct,North America,8,5,3,60,36.7,7,20,Low Risk,No,,149,1788
+U0354,Free Trial,2026-01-29,Logistics,Referral,LATAM,18,3,2,20,18.0,21,22,Low Risk,No,,0,0
+U0355,Professional,2025-12-10,EdTech,LinkedIn,LATAM,1,2,0,30,43.4,30,36,Medium Risk,No,,149,1788
+U0356,Professional,2025-12-07,EdTech,Paid Ads,Europe,5,3,3,20,33.1,30,38,Medium Risk,Yes,2026-02-16,149,1788
+U0357,Starter,2026-01-15,E-commerce,Referral,Europe,0,1,4,40,21.4,5,74,High Risk,Yes,2026-02-17,49,588
+U0358,Free Trial,2025-05-26,HR Tech,Referral,Asia Pacific,5,3,0,40,26.7,21,20,Low Risk,Yes,2026-02-20,0,0
+U0359,Starter,2025-10-25,Logistics,Product Hunt,Asia Pacific,12,2,2,90,0.8,21,37,Medium Risk,No,,49,588
+U0360,Free Trial,2025-05-29,HR Tech,Referral,Europe,1,1,1,80,29.9,3,41,Medium Risk,Yes,2026-02-22,0,0
+U0361,Starter,2025-06-16,EdTech,Paid Ads,LATAM,1,4,0,10,26.0,1,30,Low Risk,No,,49,588
+U0362,Free Trial,2025-04-29,HealthTech,Organic Search,Europe,2,1,4,60,25.6,1,60,Medium Risk,No,,0,0
+U0363,Professional,2025-09-24,FinTech,Paid Ads,India,8,3,1,30,18.8,1,17,Low Risk,No,,149,1788
+U0364,Professional,2025-04-03,HR Tech,LinkedIn,Asia Pacific,1,3,4,60,3.6,3,56,Medium Risk,Yes,2026-02-22,149,1788
+U0365,Free Trial,2025-06-03,HR Tech,Product Hunt,Europe,8,1,4,60,39.6,5,44,Medium Risk,No,,0,0
+U0366,Free Trial,2025-03-16,HealthTech,LinkedIn,LATAM,12,5,2,70,23.7,3,14,Low Risk,Yes,2026-02-18,0,0
+U0367,Starter,2025-06-15,MarTech,Product Hunt,Asia Pacific,5,4,2,70,4.8,1,30,Low Risk,No,,49,588
+U0368,Free Trial,2026-01-05,E-commerce,LinkedIn,LATAM,3,1,2,80,26.2,1,46,Medium Risk,Yes,2026-02-17,0,0
+U0369,Free Trial,2025-09-08,EdTech,Referral,North America,1,3,0,80,19.3,3,24,Low Risk,No,,0,0
+U0370,Professional,2025-11-04,EdTech,LinkedIn,LATAM,5,2,1,30,14.1,3,29,Low Risk,No,,149,1788
+U0371,Professional,2025-03-16,FinTech,Direct,Europe,5,3,0,30,18.3,3,20,Low Risk,No,,149,1788
+U0372,Professional,2026-01-21,HealthTech,Product Hunt,North America,12,4,1,60,4.4,2,19,Low Risk,No,,149,1788
+U0373,Starter,2025-08-04,EdTech,LinkedIn,LATAM,2,5,0,80,8.3,5,25,Low Risk,Yes,2026-02-16,49,588
+U0374,Professional,2025-05-27,E-commerce,Paid Ads,North America,12,3,2,60,30.5,3,18,Low Risk,No,,149,1788
+U0375,Enterprise,2026-01-03,E-commerce,Product Hunt,Asia Pacific,8,2,0,10,31.8,21,24,Low Risk,No,,499,5988
+U0376,Professional,2025-05-06,Logistics,Referral,Asia Pacific,25,2,1,30,41.9,7,19,Low Risk,No,,149,1788
+U0377,Starter,2025-12-24,Logistics,Organic Search,LATAM,2,5,3,100,39.5,14,34,Low Risk,No,,49,588
+U0378,Professional,2025-08-07,Logistics,Product Hunt,Europe,12,5,1,50,26.6,1,13,Low Risk,Yes,2026-02-22,149,1788
+U0379,Starter,2025-10-27,HR Tech,Direct,Europe,12,2,0,60,31.7,2,16,Low Risk,No,,49,588
+U0380,Starter,2025-08-25,FinTech,LinkedIn,Europe,5,2,3,40,42.6,10,40,Medium Risk,No,,49,588
+U0381,Starter,2025-11-06,HealthTech,Direct,Europe,18,1,0,30,28.0,1,24,Low Risk,Yes,2026-02-22,49,588
+U0382,Professional,2025-03-14,EdTech,LinkedIn,North America,12,3,0,50,28.1,5,14,Low Risk,No,,149,1788
+U0383,Professional,2025-09-29,EdTech,Paid Ads,LATAM,2,1,1,10,36.1,5,51,Medium Risk,No,,149,1788
+U0384,Starter,2025-07-30,MarTech,Direct,Europe,5,1,1,40,0.9,10,52,Medium Risk,Yes,2026-02-22,49,588
+U0385,Free Trial,2025-04-09,MarTech,Referral,Europe,5,1,1,60,16.8,5,33,Low Risk,Yes,2026-02-17,0,0
+U0386,Professional,2025-08-14,MarTech,Product Hunt,Asia Pacific,5,3,5,70,36.7,10,36,Medium Risk,No,,149,1788
+U0387,Starter,2025-08-05,HealthTech,Paid Ads,Europe,5,0,1,20,40.3,7,48,Medium Risk,No,,49,588
+U0388,Free Trial,2025-06-12,E-commerce,Referral,LATAM,18,0,0,30,10.1,2,31,Low Risk,No,,0,0
+U0389,Free Trial,2025-08-29,E-commerce,Referral,Asia Pacific,5,5,0,10,5.9,21,25,Low Risk,No,,0,0
+U0390,Free Trial,2025-04-28,HR Tech,Direct,LATAM,1,4,0,70,22.2,10,22,Low Risk,No,,0,0
+U0391,Starter,2025-09-23,EdTech,Direct,Europe,18,3,4,50,27.7,3,30,Low Risk,No,,49,588
+U0392,Free Trial,2025-08-25,HealthTech,Referral,Asia Pacific,8,4,1,50,40.0,14,13,Low Risk,No,,0,0
+U0393,Professional,2025-05-26,EdTech,Product Hunt,Europe,2,0,2,70,42.3,10,55,Medium Risk,Yes,2026-02-21,149,1788
+U0394,Starter,2025-12-30,FinTech,Product Hunt,LATAM,0,4,1,100,5.1,7,38,Medium Risk,Yes,2026-02-19,49,588
+U0395,Free Trial,2025-10-13,HR Tech,Referral,India,8,1,3,10,30.0,21,46,Medium Risk,Yes,2026-02-19,0,0
+U0396,Starter,2025-05-16,E-commerce,LinkedIn,India,1,5,1,60,20.8,10,25,Low Risk,No,,49,588
+U0397,Starter,2025-03-26,HR Tech,LinkedIn,Asia Pacific,18,3,0,20,14.2,3,14,Low Risk,No,,49,588
+U0398,Free Trial,2025-05-25,MarTech,Paid Ads,Asia Pacific,2,3,2,50,34.1,2,38,Medium Risk,No,,0,0
+U0399,Professional,2025-04-17,HealthTech,Organic Search,LATAM,3,2,1,50,7.8,10,44,Medium Risk,Yes,2026-02-19,149,1788
+U0400,Free Trial,2026-01-07,EdTech,Direct,Europe,5,4,1,70,12.6,7,15,Low Risk,No,,0,0
+U0401,Free Trial,2025-11-12,MarTech,Organic Search,Europe,1,1,1,50,31.7,5,47,Medium Risk,Yes,2026-02-21,0,0
+U0402,Free Trial,2025-05-19,FinTech,Paid Ads,North America,2,1,1,10,4.5,1,61,Medium Risk,Yes,2026-02-19,0,0
+U0403,Free Trial,2025-06-06,E-commerce,Product Hunt,North America,3,4,4,10,35.0,1,50,Medium Risk,No,,0,0
+U0404,Free Trial,2025-10-11,MarTech,Product Hunt,North America,1,4,0,80,20.2,10,20,Low Risk,Yes,2026-02-19,0,0
+U0405,Professional,2025-12-30,Logistics,Direct,Europe,5,3,0,40,28.5,1,20,Low Risk,No,,149,1788
+U0406,Starter,2025-10-10,EdTech,Direct,Asia Pacific,2,5,3,30,5.5,7,45,Medium Risk,Yes,2026-02-21,49,588
+U0407,Professional,2025-04-23,FinTech,Product Hunt,Europe,0,0,2,50,27.0,3,69,High Risk,Yes,2026-02-21,149,1788
+U0408,Starter,2025-03-02,Logistics,Referral,North America,0,3,2,80,6.1,2,47,Medium Risk,No,,49,588
+U0409,Professional,2025-08-23,MarTech,Product Hunt,Europe,0,2,2,30,2.3,10,64,Medium Risk,Yes,2026-02-18,149,1788
+U0410,Professional,2025-11-11,Logistics,Paid Ads,LATAM,3,4,0,80,41.2,5,20,Low Risk,Yes,2026-02-21,149,1788
+U0411,Starter,2025-10-05,Logistics,Referral,India,0,3,0,30,1.3,21,55,Medium Risk,No,,49,588
+U0412,Free Trial,2026-01-15,HR Tech,LinkedIn,India,2,3,2,20,13.1,3,42,Medium Risk,Yes,2026-02-22,0,0
+U0413,Starter,2026-01-13,FinTech,Paid Ads,Europe,18,1,1,20,25.9,14,31,Low Risk,No,,49,588
+U0414,Starter,2025-04-20,E-commerce,Organic Search,Asia Pacific,2,4,0,90,29.7,30,20,Low Risk,No,,49,588
+U0415,Starter,2025-03-26,FinTech,Referral,LATAM,8,5,3,80,3.1,7,28,Low Risk,No,,49,588
+U0416,Professional,2025-09-14,FinTech,Paid Ads,LATAM,1,4,1,30,23.9,2,29,Low Risk,No,,149,1788
+U0417,Free Trial,2025-05-07,EdTech,Direct,North America,12,3,2,70,19.5,1,18,Low Risk,No,,0,0
+U0418,Starter,2025-06-03,E-commerce,Direct,Europe,5,3,4,90,25.0,30,34,Low Risk,No,,49,588
+U0419,Starter,2025-03-29,EdTech,Direct,Asia Pacific,8,3,0,80,41.7,2,8,Low Risk,No,,49,588
+U0420,Starter,2025-07-28,FinTech,Direct,North America,35,3,1,100,13.9,2,7,Low Risk,No,,49,588
+U0421,Professional,2026-02-05,MarTech,Direct,Asia Pacific,18,3,1,60,4.7,5,19,Low Risk,Yes,2026-02-20,149,1788
+U0422,Starter,2025-04-24,HealthTech,Paid Ads,Asia Pacific,12,0,0,90,33.2,10,29,Low Risk,No,,49,588
+U0423,Free Trial,2025-02-28,HR Tech,LinkedIn,North America,5,2,2,60,4.0,1,40,Medium Risk,No,,0,0
+U0424,Free Trial,2025-07-09,EdTech,Organic Search,Europe,8,4,4,60,28.6,1,26,Low Risk,No,,0,0
+U0425,Free Trial,2025-05-03,HealthTech,Referral,LATAM,8,1,2,100,43.7,10,30,Low Risk,No,,0,0
+U0426,Free Trial,2025-07-10,E-commerce,Product Hunt,Europe,1,0,1,10,18.3,1,58,Medium Risk,Yes,2026-02-16,0,0
+U0427,Professional,2025-12-09,EdTech,LinkedIn,Europe,5,3,0,60,33.2,2,16,Low Risk,Yes,2026-02-16,149,1788
+U0428,Starter,2025-03-03,Logistics,Organic Search,North America,8,2,0,40,26.9,1,20,Low Risk,No,,49,588
+U0429,Enterprise,2025-04-07,MarTech,Product Hunt,LATAM,1,0,3,30,17.1,10,65,High Risk,No,,499,5988
+U0430,Free Trial,2026-01-20,HealthTech,LinkedIn,Europe,18,4,0,70,5.5,5,7,Low Risk,Yes,2026-02-21,0,0
+U0431,Professional,2025-10-31,HealthTech,LinkedIn,LATAM,12,3,1,100,31.4,10,11,Low Risk,No,,149,1788
+U0432,Enterprise,2025-05-23,FinTech,Referral,Europe,0,1,2,40,21.2,30,62,Medium Risk,Yes,2026-02-17,499,5988
+U0433,Free Trial,2025-03-16,E-commerce,Organic Search,North America,2,5,0,100,23.1,10,20,Low Risk,No,,0,0
+U0434,Starter,2025-04-17,Logistics,Organic Search,Europe,2,5,1,70,2.3,30,35,Medium Risk,Yes,2026-02-19,49,588
+U0435,Starter,2025-11-28,FinTech,Referral,Asia Pacific,3,2,5,100,12.8,1,50,Medium Risk,Yes,2026-02-19,49,588
+U0436,Professional,2026-02-01,Logistics,Referral,Europe,1,5,2,20,17.5,30,38,Medium Risk,No,,149,1788
+U0437,Starter,2025-10-23,EdTech,Paid Ads,LATAM,1,5,4,40,24.6,2,46,Medium Risk,Yes,2026-02-18,49,588
+U0438,Professional,2025-11-05,MarTech,Paid Ads,Asia Pacific,8,5,4,50,41.0,14,30,Low Risk,No,,149,1788
+U0439,Starter,2025-11-28,E-commerce,Organic Search,LATAM,5,4,0,80,7.0,1,15,Low Risk,No,,49,588
+U0440,Enterprise,2025-07-21,E-commerce,Product Hunt,Asia Pacific,1,1,0,10,44.4,7,48,Medium Risk,No,,499,5988
+U0441,Starter,2025-04-17,HealthTech,Paid Ads,North America,3,3,1,60,27.4,10,29,Low Risk,No,,49,588
+U0442,Professional,2025-06-10,EdTech,Paid Ads,Europe,2,0,2,10,12.5,3,63,Medium Risk,No,,149,1788
+U0443,Enterprise,2025-11-04,FinTech,Paid Ads,India,18,3,0,50,11.5,3,10,Low Risk,Yes,2026-02-17,499,5988
+U0444,Professional,2025-09-09,EdTech,LinkedIn,LATAM,5,3,3,80,23.7,5,28,Low Risk,No,,149,1788
+U0445,Free Trial,2025-10-14,Logistics,LinkedIn,India,35,0,0,80,43.3,2,25,Low Risk,No,,0,0
+U0446,Professional,2025-09-23,EdTech,Paid Ads,India,2,5,2,90,21.1,7,28,Low Risk,Yes,2026-02-18,149,1788
+U0447,Free Trial,2025-04-23,HR Tech,LinkedIn,Europe,3,2,0,50,40.4,21,36,Medium Risk,No,,0,0
+U0448,Free Trial,2025-09-04,HR Tech,Direct,Europe,8,1,0,50,16.7,5,28,Low Risk,No,,0,0
+U0449,Professional,2025-05-31,Logistics,Paid Ads,India,5,0,0,40,39.3,21,41,Medium Risk,Yes,2026-02-21,149,1788
+U0450,Free Trial,2026-01-21,EdTech,Referral,Asia Pacific,8,5,0,30,40.5,30,10,Low Risk,Yes,2026-02-16,0,0
+U0451,Free Trial,2025-06-27,EdTech,Product Hunt,LATAM,12,3,1,30,29.8,5,17,Low Risk,No,,0,0
+U0452,Starter,2026-02-13,HealthTech,LinkedIn,Asia Pacific,8,3,3,10,7.1,7,37,Medium Risk,Yes,2026-02-16,49,588
+U0453,Free Trial,2025-04-27,MarTech,LinkedIn,Asia Pacific,3,0,0,100,7.7,2,50,Medium Risk,No,,0,0
+U0454,Professional,2025-04-29,MarTech,LinkedIn,Europe,25,4,0,10,34.7,3,10,Low Risk,No,,149,1788
+U0455,Professional,2025-07-13,MarTech,LinkedIn,North America,2,1,2,40,24.0,5,52,Medium Risk,No,,149,1788
+U0456,Starter,2025-12-23,Logistics,Direct,LATAM,35,3,2,90,44.4,2,12,Low Risk,No,,49,588
+U0457,Free Trial,2025-05-23,Logistics,LinkedIn,Asia Pacific,25,3,1,70,22.6,14,9,Low Risk,No,,0,0
+U0458,Free Trial,2025-09-21,HealthTech,Organic Search,North America,0,3,0,80,36.1,30,34,Low Risk,No,,0,0
+U0459,Free Trial,2025-05-06,MarTech,Direct,Europe,0,1,0,80,14.2,5,48,Medium Risk,Yes,2026-02-22,0,0
+U0460,Free Trial,2025-08-30,E-commerce,Product Hunt,LATAM,8,0,0,40,15.5,10,35,Medium Risk,No,,0,0
+U0461,Professional,2025-03-23,HealthTech,Product Hunt,Europe,8,5,1,40,35.4,3,13,Low Risk,No,,149,1788
+U0462,Professional,2025-09-16,Logistics,Direct,Asia Pacific,5,0,1,40,41.3,14,44,Medium Risk,Yes,2026-02-21,149,1788
+U0463,Free Trial,2026-02-01,E-commerce,Product Hunt,LATAM,12,3,0,60,39.0,10,10,Low Risk,No,,0,0
+U0464,Free Trial,2026-01-31,E-commerce,Product Hunt,North America,5,1,1,100,10.1,2,31,Low Risk,Yes,2026-02-16,0,0
+U0465,Free Trial,2025-11-05,FinTech,Product Hunt,LATAM,0,3,1,30,41.6,10,43,Medium Risk,No,,0,0
+U0466,Professional,2025-12-05,MarTech,Organic Search,LATAM,8,1,2,50,32.3,5,36,Medium Risk,Yes,2026-02-22,149,1788
+U0467,Professional,2025-04-18,MarTech,Organic Search,Asia Pacific,5,0,1,70,14.4,7,40,Medium Risk,Yes,2026-02-21,149,1788
+U0468,Free Trial,2025-11-10,E-commerce,Referral,LATAM,3,2,0,20,12.7,1,40,Medium Risk,No,,0,0
+U0469,Starter,2025-11-03,Logistics,Referral,LATAM,3,1,2,40,11.4,1,52,Medium Risk,No,,49,588
+U0470,Free Trial,2025-07-04,FinTech,Paid Ads,North America,5,3,0,10,19.5,1,24,Low Risk,No,,0,0
+U0471,Starter,2025-02-28,HR Tech,Product Hunt,LATAM,3,2,0,70,36.5,1,32,Low Risk,No,,49,588
+U0472,Professional,2025-05-02,HealthTech,Organic Search,India,1,2,1,80,21.4,30,33,Low Risk,Yes,2026-02-18,149,1788
+U0473,Free Trial,2025-08-14,EdTech,Paid Ads,Asia Pacific,12,5,1,10,21.7,3,17,Low Risk,No,,0,0
+U0474,Free Trial,2025-08-22,Logistics,LinkedIn,Europe,5,2,2,20,25.2,1,38,Medium Risk,Yes,2026-02-19,0,0
+U0475,Starter,2025-07-20,HealthTech,LinkedIn,Europe,5,5,0,40,36.7,7,16,Low Risk,No,,49,588
+U0476,Starter,2025-08-25,Logistics,Direct,Europe,1,3,2,70,37.7,1,34,Low Risk,No,,49,588
+U0477,Free Trial,2025-12-29,MarTech,Product Hunt,Europe,3,2,1,70,27.0,14,35,Medium Risk,No,,0,0
+U0478,Starter,2026-01-16,FinTech,Paid Ads,Europe,18,5,1,10,7.0,1,18,Low Risk,No,,49,588
+U0479,Starter,2025-04-27,EdTech,Paid Ads,Europe,8,2,1,90,14.1,30,17,Low Risk,No,,49,588
+U0480,Enterprise,2025-08-24,FinTech,LinkedIn,North America,8,3,3,80,3.3,21,32,Low Risk,No,,499,5988
+U0481,Free Trial,2025-05-06,MarTech,Referral,North America,18,4,0,70,18.0,2,2,Low Risk,No,,0,0
+U0482,Starter,2025-05-13,HealthTech,Direct,Europe,5,1,0,90,37.9,1,28,Low Risk,No,,49,588
+U0483,Professional,2025-12-10,FinTech,Organic Search,North America,1,5,2,100,6.5,1,33,Low Risk,No,,149,1788
+U0484,Professional,2025-02-25,Logistics,Product Hunt,LATAM,1,3,1,50,16.3,2,33,Low Risk,No,,149,1788
+U0485,Starter,2025-10-18,HR Tech,LinkedIn,Asia Pacific,3,3,0,100,25.8,10,24,Low Risk,Yes,2026-02-19,49,588
+U0486,Enterprise,2026-01-07,HealthTech,Direct,LATAM,35,5,2,50,4.0,21,24,Low Risk,Yes,2026-02-19,499,5988
+U0487,Starter,2025-03-14,HR Tech,Organic Search,LATAM,12,2,0,40,35.1,5,20,Low Risk,No,,49,588
+U0488,Starter,2025-08-31,EdTech,Referral,Asia Pacific,2,0,4,70,32.9,7,67,High Risk,Yes,2026-02-19,49,588
+U0489,Starter,2025-04-29,FinTech,Direct,Asia Pacific,12,3,0,20,23.0,21,18,Low Risk,No,,49,588
+U0490,Free Trial,2025-09-26,E-commerce,Referral,North America,8,3,4,70,29.8,3,30,Low Risk,Yes,2026-02-16,0,0
+U0491,Professional,2025-06-13,HealthTech,LinkedIn,North America,3,0,0,90,7.4,5,50,Medium Risk,No,,149,1788
+U0492,Professional,2025-10-18,HR Tech,Product Hunt,Europe,2,4,0,70,34.1,1,22,Low Risk,Yes,2026-02-19,149,1788
+U0493,Starter,2025-06-18,HR Tech,LinkedIn,Europe,3,4,1,20,39.2,1,33,Low Risk,No,,49,588
+U0494,Starter,2025-03-06,E-commerce,LinkedIn,North America,1,3,0,80,27.7,7,24,Low Risk,No,,49,588
+U0495,Free Trial,2025-12-28,E-commerce,Direct,LATAM,3,4,2,70,26.7,2,30,Low Risk,No,,0,0
+U0496,Professional,2025-11-16,E-commerce,LinkedIn,North America,8,4,0,20,5.1,5,19,Low Risk,No,,149,1788
+U0497,Free Trial,2025-11-10,FinTech,Organic Search,LATAM,1,5,2,80,42.8,7,28,Low Risk,No,,0,0
+U0498,Free Trial,2025-04-13,HealthTech,Product Hunt,LATAM,12,1,0,30,13.6,10,28,Low Risk,Yes,2026-02-19,0,0
+U0499,Enterprise,2025-09-28,MarTech,Product Hunt,Asia Pacific,2,4,0,10,17.8,30,30,Low Risk,Yes,2026-02-16,499,5988
+U0500,Free Trial,2025-07-06,FinTech,Product Hunt,Europe,8,1,1,20,34.7,2,35,Medium Risk,No,,0,0
